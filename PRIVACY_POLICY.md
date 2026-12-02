@@ -1,113 +1,21 @@
-# Privacy Policy for Temu Price Comparison Extension
+# Privacy policy for Temu Price Comparison
 
-**Last Updated:** July 26, 2024
+Updated November 30, 2026
 
-## Introduction
+## Price comparison
 
-This Privacy Policy describes how the Temu Price Comparison Chrome Extension ("we," "our," or "us") collects, uses, and protects your information when you use our browser extension.
+On an Amazon.com product page, the extension reads the product title, product identifier, and displayed price. If it needs a live comparison, it sends a search query derived from the title to Temu without browser credentials. The Amazon price stays in your browser. To speed up repeat comparisons, Chrome can store up to 50 recent listing prices and the Amazon products they were matched to on your device. The extension uses these prices for up to 30 minutes and removes expired records when it saves a new price. It can also download a public list of popular product comparisons from GitHub. That request omits credentials and does not include which Amazon product you are viewing.
 
-## Information We Collect
+Chrome also remembers which Amazon products have already shown the toolbar icon cue during your browser session. The extension keeps that information on your device and uses it to avoid replaying the cue when you revisit a product.
 
-### **Local Data Only**
-Our extension operates entirely locally within your browser. We do not collect, store, or transmit any personal information to external servers.
+If you click **Search Temu** or **View on Temu**, Chrome opens the corresponding page for you. Temu handles these visits under its own privacy policy. For **Search Temu**, the extension reads the titles, links, and displayed prices of the first three product results once so it can update the comparison on Amazon.
 
-### **Data Stored Locally**
-- **Product Information**: When you visit Amazon product pages, we temporarily extract product details (title, price, image) for price comparison purposes
-- **Search History**: Your search queries and comparison results are stored locally in your browser
-- **Extension Settings**: Your preferences and settings are stored locally
-- **Usage Statistics**: Basic usage data (number of searches, potential savings) is stored locally
+## Affiliate offers
 
-### **No Personal Information**
-We do not collect:
-- Personal identification information (name, email, address)
-- Financial information
-- Browsing history outside of Amazon product pages
-- Any data that could identify you personally
+The toolbar popup displays affiliate offers and selected products. Clicking a sponsored link opens a referral link provided by Temu that can identify the campaign or product to Temu. Temu may attribute a qualifying action to the extension's publisher. The extension does not add affiliate tracking to searches or product links from the Amazon comparison card.
 
-## How We Use Information
+When you open the popup, it may download a public list of selected products and illustrations hosted on GitHub. These requests omit credentials and do not include your Amazon product, browsing history, or Temu account data. The last successful list is stored locally in Chrome for quick loading.
 
-### **Local Processing Only**
-- **Price Comparison**: Extract product information from Amazon pages to compare with Temu prices
-- **Search Functionality**: Generate search queries to find similar products on Temu
-- **User Experience**: Store your preferences and settings to improve functionality
-- **Statistics**: Calculate potential savings for your reference
+## Contact
 
-### **No External Transmission**
-- All data processing occurs locally in your browser
-- No information is sent to our servers or third parties
-- No tracking or analytics are performed
-
-## Data Storage and Security
-
-### **Local Storage**
-- All data is stored locally using Chrome's storage API
-- Data remains on your device and is not accessible to us
-- You can clear this data at any time through Chrome's extension settings
-
-### **Security Measures**
-- No external network requests for data collection
-- No cookies or tracking mechanisms
-- No persistent identifiers
-
-## Third-Party Services
-
-### **Amazon.com**
-- We access Amazon product pages to extract product information
-- We do not store or transmit any Amazon data
-- All processing is done locally in your browser
-
-### **Temu.com**
-- We generate search links to Temu for price comparison
-- We do not collect or store any Temu data
-- Links are generated locally and opened in new tabs
-
-## Your Rights and Choices
-
-### **Data Control**
-- **Clear Data**: You can clear all stored data through Chrome's extension settings
-- **Disable Extension**: You can disable or uninstall the extension at any time
-- **No Opt-out Required**: Since we don't collect personal data, no opt-out process is needed
-
-### **Access and Deletion**
-- All data is stored locally and can be accessed through Chrome's developer tools
-- To delete all data, uninstall the extension or clear Chrome's extension data
-
-## Children's Privacy
-
-Our extension does not knowingly collect any personal information from children under 13. Since we don't collect personal information from anyone, this extension is safe for users of all ages.
-
-## Changes to This Policy
-
-We may update this Privacy Policy from time to time. We will notify users of any material changes by:
-- Updating the extension version
-- Posting the new Privacy Policy in the extension repository
-- Updating the "Last Updated" date
-
-## Contact Information
-
-If you have any questions about this Privacy Policy, please contact us at:
-- **Email**: bzz79987@gmail.com
-- **Subject**: Temu Price Comparison Extension Privacy Policy
-
-## Legal Basis
-
-This Privacy Policy is provided in compliance with:
-- Chrome Web Store Developer Program Policies
-- General Data Protection Regulation (GDPR) requirements
-- California Consumer Privacy Act (CCPA) requirements
-- Other applicable privacy laws and regulations
-
-## Data Retention
-
-Since all data is stored locally:
-- Data persists until you clear it or uninstall the extension
-- No automatic deletion occurs
-- You have full control over data retention
-
-## International Users
-
-This extension is designed to work globally and complies with international privacy standards. Since no personal data is collected or transmitted, no special international data transfer considerations apply.
-
----
-
-**By using the Temu Price Comparison Extension, you agree to this Privacy Policy.** 
+Send privacy questions to bzz79987@gmail.com.
